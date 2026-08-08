@@ -1,0 +1,40 @@
+# PhoneConnect coverage configuration
+#
+# What this badge measures:
+#   The Codecov badge and report below only cover scripts/phone-http-proxy.py,
+#   the only Python component in this repo. It is exercised with mocked HTTP
+#   requests/responses, so the tests do not need a real phone or network.
+#
+# What it does NOT measure:
+#   - The Node.js MCP bridge (mcp-bridge/bridge.mjs) is validated with syntax
+#     checks, npm audit, and a smoke test that ensures it exits when the API key
+#     is missing.
+#   - Shell scripts are checked with bash -n and ShellCheck.
+#   - The real phone/Tailscale end-to-end path is tested manually before any
+#     release, because it requires an Android device, PocketMCP, and a live
+#     Tailscale tailnet.
+#
+# Targets are intentionally modest because the only automatable unit-test layer
+# is the small Python proxy helper.
+
+coverage:
+  status:
+    project:
+      default:
+        target: 55%
+        threshold: 5%
+    patch:
+      default:
+        target: 40%
+        threshold: 10%
+
+comment:
+  layout: "diff, flags, files"
+  behavior: default
+  require_changes: true
+
+ignore:
+  - "mcp-bridge/**"
+  - "scripts/*.mjs"
+  - "scripts/*.sh"
+  - "tests/**"
