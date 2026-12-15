@@ -2,13 +2,13 @@
 
 Experimental bridge: connect **your Android phone** to a **Cursor Cloud Agent** so the agent can use [PocketMCP](https://github.com/supermemoryai/pocketmcp) tools (tap, apps, screen state) over a **Tailscale** SOCKS5 link.
 
-**Status:** experimental · **Requires:** Android + PocketMCP + Tailscale + Cursor Cloud Agent · [MIT](LICENSE)
+**Status:** experimental · **Requires:** Android + PocketMCP + Tailscale + Cursor Cloud Agent · [Apache-2.0](LICENSE)
 
 **Project age:** first commit on 2026-07-15.
 
 [![CI](https://github.com/Airuxn/PhoneConnect/actions/workflows/ci.yml/badge.svg)](https://github.com/Airuxn/PhoneConnect/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/Airuxn/PhoneConnect/branch/main/graph/badge.svg)](https://codecov.io/gh/Airuxn/PhoneConnect)
-[![License](https://img.shields.io/github/license/Airuxn/PhoneConnect)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 **Quality:** CI (ShellCheck, bridge smoke, npm audit) · CodeQL · Dependabot · Vercel `ignoreCommand` waits for CI + CodeQL if hosted on Vercel
 
@@ -149,7 +149,10 @@ See [SECURITY.md](SECURITY.md) for the security model, deployment guidance, and 
 
 ## 📄 License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+Licensed under the **[Apache License, Version 2.0](LICENSE)**. Commercial use and forks are
+allowed. Redistributions must include [LICENSE](LICENSE) and [NOTICE](NOTICE) (copyright and
+**Airuxn** attribution). Link to this repository in docs or credits; see [CITATION.cff](CITATION.cff)
+for academic citation.
 
 ---
 

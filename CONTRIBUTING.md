@@ -41,4 +41,4 @@ Document screen_state golden rule in setup guide
 
 ## License
 
-By contributing, you agree your contributions are licensed under the [MIT License](LICENSE).
+By contributing, you agree your contributions are licensed under the [Apache License, Version 2.0](LICENSE).
